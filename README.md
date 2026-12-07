@@ -1,6 +1,6 @@
 <!-- 타이틀 : 나중에 이미지로 바꿔보자 -->
 <h1 align="center">💡 designer yunhee 💡</h1>
-
+<!--
 <!-- 본문 -->
 <h3 align="center">🛠️ Tools 🛠️</h3>
 <div align="center">
@@ -28,7 +28,7 @@
 </div>
 
 <br>
-
+-->
 <h3 align="center">📩 contact 📩</h3>
 <div align="center">
    <a href="https://www.linkedin.com/in/yunhee-jung-8b7bb1334">
