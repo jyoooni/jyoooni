@@ -1,7 +1,7 @@
 <!-- 타이틀 : 나중에 이미지로 바꿔보자 -->
 <h1 align="center">💡 designer yunhee 💡</h1>
 <!--
-<!-- 본문 -->
+
 <h3 align="center">🛠️ Tools 🛠️</h3>
 <div align="center">
    <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />&nbsp
